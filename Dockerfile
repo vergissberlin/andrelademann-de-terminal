@@ -1,4 +1,4 @@
-FROM node:11-alpine
+FROM node:26-alpine
 
 # myself
 RUN apk add bash bash-completion vim mc
